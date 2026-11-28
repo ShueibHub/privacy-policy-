@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="author" content="ShueibHub">
+  <meta name="description" content="سياسة الخصوصية الخاصة بتطبيق ProgForge. توضح كيفية تعامل التطبيق مع النصوص والإعدادات والبيانات على جهازك.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shueibhub.dpdns.org/progforge.html">
+  <title>سياسة خصوصية ProgForge</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #000;
+      --panel: #15181d;
+      --text: #f5f5f7;
+      --muted: #aeb1b8;
+      --accent: #aebdff;
+      --line: #292d34;
+      --content-width: 680px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      min-height: 100%;
+      background: var(--page);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      padding: 22px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--page);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    .policy {
+      width: min(100%, var(--content-width));
+      padding: clamp(25px, 6vw, 42px) clamp(22px, 6vw, 42px) 30px;
+      border: 1px solid rgba(255,255,255,.035);
+      border-radius: 36px;
+      background: var(--panel);
+      box-shadow: 0 18px 60px rgba(0,0,0,.28);
+    }
+
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .app-name {
+      direction: ltr;
+      unicode-bidi: isolate;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: .2px;
+    }
+
+    .language-button {
+      min-height: 36px;
+      padding: 5px 13px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: transparent;
+      color: var(--accent);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .language-button:hover { background: rgba(174,189,255,.08); }
+    .language-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    h1 {
+      margin: 0 0 17px;
+      color: var(--text);
+      font-size: clamp(27px, 6vw, 36px);
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: -.5px;
+    }
+
+    .intro {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: clamp(15px, 3.8vw, 18px);
+      font-weight: 650;
+      line-height: 1.85;
+    }
+
+    .section { margin-top: 25px; }
+
+    h2 {
+      margin: 0 0 8px;
+      color: var(--text);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.5;
+    }
+
+    .section p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.85;
+    }
+
+    .section a {
+      color: var(--accent);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .section a:hover { text-decoration: underline; }
+
+    .contact { margin-top: 27px; }
+
+    .footer {
+      margin-top: 34px;
+      padding-top: 17px;
+      border-top: 1px solid var(--line);
+      color: #777d87;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    [hidden] { display: none !important; }
+
+    @media (max-width: 480px) {
+      body { padding: 12px; align-items: flex-start; }
+      .policy {
+        margin: 8px 0;
+        padding: 25px 22px 24px;
+        border-radius: 30px;
+      }
+      .topline { margin-bottom: 20px; }
+      .intro { margin-bottom: 25px; }
+      .section { margin-top: 23px; }
+      h2 { font-size: 18px; }
+      .section p { font-size: 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="policy">
+    <div class="topline">
+      <span class="app-name">ProgForge</span>
+      <button class="language-button" id="language-toggle" type="button" aria-label="Switch to English">English</button>
+    </div>
+
+    <div id="arabic-policy" lang="ar" dir="rtl">
+      <h1>سياسة الخصوصية</h1>
+      <p class="intro">صُمم ProgForge ليعمل محليًا ويحترم خصوصيتك. يوضح هذا القسم البيانات التي يتعامل معها الإصدار الحالي.</p>
+
+      <section class="section">
+        <h2>جمع البيانات ومشاركتها</h2>
+        <p>لا يجمع ProgForge بيانات شخصية، ولا يبيعها أو يشاركها مع المطور أو مع جهات خارجية. لا يحتوي الإصدار الحالي على إعلانات أو أدوات تحليلات أو تتبع.</p>
+      </section>
+
+      <section class="section">
+        <h2>النصوص التي تكتبها</h2>
+        <p>يستخدم الكيبورد واجهة إدخال أندرويد لإرسال الأحرف إلى حقل النص الذي اخترته. لا يسجل ProgForge ما تكتبه ولا يحفظ محتوى الحقول، ولا يرسل النصوص إلى المطور أو إلى خادم خارجي.</p>
+      </section>
+
+      <section class="section">
+        <h2>الاتصال والأذونات</h2>
+        <p>لا يتطلب التطبيق إذن الإنترنت في الإصدار الحالي، ولذلك لا ينشئ اتصال شبكة لإرسال بياناتك. فتح رابط المطور ينقلك إلى التطبيق أو المتصفح الخارجي المناسب، وتخضع تجربتك هناك لسياسة المنصة التي اخترتها.</p>
+      </section>
+
+      <section class="section">
+        <h2>الإعدادات والتخزين</h2>
+        <p>تحفظ تفضيلات التطبيق، مثل المظهر واللغة واللون المميز، في مساحة التخزين الخاصة بالتطبيق على جهازك. لا تُرسل هذه التفضيلات إلى خوادم ProgForge.</p>
+      </section>
+
+      <section class="section">
+        <h2>روابط الجهات الخارجية</h2>
+        <p>تحتوي صفحة المطور على روابط إلى الموقع ويوتيوب وGitHub ومنصة X والبريد الإلكتروني. عند فتح أي رابط، تتعامل مباشرة مع الخدمة الخارجية وتُطبق سياسة الخصوصية وشروط الاستخدام الخاصة بها.</p>
+      </section>
+
+      <section class="section">
+        <h2>التغييرات على السياسة</h2>
+        <p>قد تُحدّث هذه السياسة عند تغيير ميزات التطبيق أو طريقة عمله. ستظهر النسخة المحدثة داخل هذا القسم.</p>
+      </section>
+
+      <section class="section contact">
+        <h2>التواصل</h2>
+        <p>لأي استفسار حول الخصوصية، تواصل مع المطور عبر <a href="mailto:Shueibhub@gmail.com" dir="ltr">Shueibhub@gmail.com</a>.</p>
+      </section>
+    </div>
+
+    <div id="english-policy" lang="en" dir="ltr" hidden>
+      <h1>Privacy Policy</h1>
+      <p class="intro">ProgForge is designed to work locally and respect your privacy. This policy explains the data handled by the current version of the app.</p>
+
+      <section class="section">
+        <h2>Data Collection and Sharing</h2>
+        <p>ProgForge does not collect personal data, sell it, or share it with the developer or any third parties. The current version contains no advertisements, analytics tools, or tracking.</p>
+      </section>
+
+      <section class="section">
+        <h2>Text You Type</h2>
+        <p>The keyboard uses Android's input interface to send characters to the text field you select. ProgForge does not log what you type, store the contents of text fields, or send your text to the developer or any external server.</p>
+      </section>
+
+      <section class="section">
+        <h2>Network Access and Permissions</h2>
+        <p>The current version of the app does not require the Internet permission and therefore does not establish network connections to send your data. Opening a developer link takes you to the relevant external app or browser. Your experience there is governed by the policies of the platform you choose.</p>
+      </section>
+
+      <section class="section">
+        <h2>Settings and Storage</h2>
+        <p>App preferences, such as appearance, language, and accent color, are saved in the app-specific storage on your device. These preferences are not sent to ProgForge servers.</p>
+      </section>
+
+      <section class="section">
+        <h2>External Links</h2>
+        <p>The developer's page contains links to the website, YouTube, GitHub, X, and email. When you open any of these links, you interact directly with the external service, which is governed by its own privacy policy and terms of use.</p>
+      </section>
+
+      <section class="section">
+        <h2>Changes to This Policy</h2>
+        <p>This policy may be updated when the app's features or functionality change. The updated version will be published in this section.</p>
+      </section>
+
+      <section class="section contact">
+        <h2>Contact</h2>
+        <p>For privacy-related questions, contact the developer at <a href="mailto:Shueibhub@gmail.com">Shueibhub@gmail.com</a>.</p>
+      </section>
+    </div>
+
+    <div class="footer" id="footer-text">ProgForge · Privacy Policy</div>
+  </main>
+
+  <script>
+    const languageButton = document.getElementById('language-toggle');
+    const arabicPolicy = document.getElementById('arabic-policy');
+    const englishPolicy = document.getElementById('english-policy');
+    const footerText = document.getElementById('footer-text');
+
+    function setLanguage(language) {
+      const isArabic = language === 'ar';
+
+      arabicPolicy.hidden = !isArabic;
+      englishPolicy.hidden = isArabic;
+
+      document.documentElement.lang = language;
+      document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+      languageButton.textContent = isArabic ? 'English' : 'العربية';
+      languageButton.setAttribute(
+        'aria-label',
+        isArabic ? 'Switch to English' : 'التبديل إلى العربية'
+      );
+      document.title = isArabic
+        ? 'سياسة خصوصية ProgForge'
+        : 'ProgForge Privacy Policy';
+      footerText.textContent = isArabic
+        ? 'ProgForge · سياسة الخصوصية'
+        : 'ProgForge · Privacy Policy';
+    }
+
+    languageButton.addEventListener('click', () => {
+      const nextLanguage = document.documentElement.lang === 'ar' ? 'en' : 'ar';
+      setLanguage(nextLanguage);
+    });
+  </script>
+</body>
+</html>
