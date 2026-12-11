@@ -1,1 +1,136 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Win11Forge Privacy Policy | سياسة الخصوصية</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1c1f24;--muted:#5b6470;--line:#e3e6ea;--accent:#ff6b1a;--ok:#2ea043}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#9aa4b0;--line:#2a313a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+header{text-align:center;padding:28px 0 8px}
+h1{margin:0 0 6px;font-size:1.9rem}
+.sub{color:var(--muted);margin:0}
+.tabs{display:flex;gap:8px;justify-content:center;margin:20px 0}
+.tabs a{padding:8px 20px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;background:var(--card);font-weight:600}
+.tabs a:hover{border-color:var(--accent)}
+section.lang{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 22px 22px;margin-top:20px}
+h2{font-size:1.25rem;margin:28px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
+h3{font-size:1.02rem;margin:18px 0 4px}
+p,li{margin:6px 0}
+ul{padding-inline-start:22px}
+.badge{display:inline-block;background:var(--ok);color:#fff;border-radius:6px;padding:1px 9px;font-size:.85rem;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+th{background:rgba(255,107,26,.1)}
+.scroll{overflow-x:auto}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.9rem}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Win11Forge</h1>
+<p class="sub">Privacy Policy &nbsp;·&nbsp; سياسة الخصوصية</p>
+<p class="sub">Last updated: December 11, 2026 &nbsp;·&nbsp; آخر تحديث: 11 ديسمبر 2026</p>
+</header>
+<nav class="tabs"><a href="#en">English</a><a href="#ar">العربية</a></nav>
+
+<section class="lang" id="en" lang="en" dir="ltr">
+<h2>Overview</h2>
+<p>Win11Forge (package <code>com.shueibhub.win11forgehub</code>) is an Android app by <b>ShueibHub</b> that provides a Windows 11 style desktop experience. We do not run any servers for this app, we do not collect your personal data, and we do not show ads or sell anything inside the app.</p>
+<p><span class="badge">No ads</span> <span class="badge">No in-app purchases</span> <span class="badge">No accounts</span> <span class="badge">No analytics</span></p>
+
+<h2>Data we collect</h2>
+<p>None. Win11Forge has no sign-in, no analytics or crash-reporting SDKs, and no advertising SDKs. Nothing you do in the app is sent to the developer.</p>
+
+<h2>Data stored on your device</h2>
+<p>The app saves its own settings locally in private app storage, such as desktop layout, shortcuts, keyboard options, virtual drive entries and weather preferences. This data never leaves your device and is removed when you clear the app data or uninstall the app.</p>
+
+<h2>Permissions and why they are used</h2>
+<div class="scroll"><table>
+<tr><th>Permission</th><th>Purpose</th></tr>
+<tr><td>All files access (<code>MANAGE_EXTERNAL_STORAGE</code>) and legacy storage permissions</td><td>Lets File Explorer, the media player, the PDF viewer and the text editor open, list, copy, move, rename, delete and archive files you choose to work with. Files are processed on your device only.</td></tr>
+<tr><td>Internet and network state</td><td>Used for the weather widget and the built-in Google window, and to show connection status.</td></tr>
+<tr><td>Wi-Fi state, change Wi-Fi state, nearby Wi-Fi devices</td><td>Used by the system tray panels to show and toggle Wi-Fi and list available networks. Network names are shown on screen only.</td></tr>
+<tr><td>Location (fine)</td><td>Used to get the weather for your area and because Android requires it to scan for Wi-Fi networks. Your location is not stored or sent to us.</td></tr>
+</table></div>
+<p>You can deny or revoke any permission in Android settings. Features that depend on it will stop working, and the rest of the app keeps working.</p>
+
+<h2>Third-party services</h2>
+<p>Some features contact third-party services directly from your device. These requests go to them, not to us, and are subject to their own policies.</p>
+<ul>
+<li><b>Weather:</b> forecast data is requested from <a href="https://open-meteo.com/en/terms">Open-Meteo</a> using coordinates. If the app cannot read a device location, it may estimate your approximate area from your IP address using <a href="https://ipapi.co/privacy/">ipapi.co</a> or <a href="https://ipwho.is/">ipwho.is</a>.</li>
+<li><b>Google window:</b> an embedded browser (Android WebView) loads <a href="https://policies.google.com/privacy">Google</a> pages and any sites you open from there. Those sites can use cookies and local storage as in any browser. We do not see or control your browsing.</li>
+<li><b>Links:</b> opening the developer's GitHub, YouTube or website links launches your browser or the respective app.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>We do not collect your data, so we have nothing to sell, rent or share with third parties.</p>
+
+<h2>Children</h2>
+<p>The app is not directed to children under 13 and does not knowingly collect information from anyone.</p>
+
+<h2>Security</h2>
+<p>All processing happens locally on your device. Only download the app from the official release links published by ShueibHub on GitHub.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be published on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions or concerns? Open an issue at <a href="https://github.com/ShueibHub/ShueibHub-Forge/issues">github.com/ShueibHub/ShueibHub-Forge</a>.</p>
+</section>
+
+<section class="lang" id="ar" lang="ar" dir="rtl">
+<h2>نظرة عامة</h2>
+<p>Win11Forge (اسم الحزمة <code dir="ltr">com.shueibhub.win11forgehub</code>) تطبيق Android من <b>ShueibHub</b> يقدّم تجربة سطح مكتب بستايل ويندوز 11. ما نشغّل أي خوادم لهذا التطبيق، وما نجمع بياناتك الشخصية، وما فيه إعلانات ولا مشتريات داخل التطبيق.</p>
+<p><span class="badge">بدون إعلانات</span> <span class="badge">بدون مشتريات</span> <span class="badge">بدون حسابات</span> <span class="badge">بدون تحليلات</span></p>
+
+<h2>البيانات التي نجمعها</h2>
+<p>لا شيء. التطبيق ما فيه تسجيل دخول، ولا مكتبات تحليلات أو تقارير أعطال، ولا مكتبات إعلانات. ولا يُرسل أي شيء تفعله داخل التطبيق إلى المطوّر.</p>
+
+<h2>البيانات المخزنة على جهازك</h2>
+<p>يحفظ التطبيق إعداداته محلياً في مساحته الخاصة، مثل تخطيط سطح المكتب والاختصارات وخيارات لوحة المفاتيح وسجلات الأقراص الافتراضية وتفضيلات الطقس. هذه البيانات لا تغادر جهازك، وتُحذف عند مسح بيانات التطبيق أو حذفه.</p>
+
+<h2>الصلاحيات وسبب استخدامها</h2>
+<div class="scroll"><table>
+<tr><th>الصلاحية</th><th>الغرض</th></tr>
+<tr><td>الوصول لجميع الملفات (<code dir="ltr">MANAGE_EXTERNAL_STORAGE</code>) وصلاحيات التخزين القديمة</td><td>تتيح لمستكشف الملفات ومشغل الوسائط وعارض PDF ومحرر النصوص فتح الملفات التي تختارها وعرضها ونسخها ونقلها وإعادة تسميتها وحذفها وأرشفتها. تتم المعالجة على جهازك فقط.</td></tr>
+<tr><td>الإنترنت وحالة الشبكة</td><td>تُستخدم لأداة الطقس ونافذة Google المدمجة ولعرض حالة الاتصال.</td></tr>
+<tr><td>حالة Wi-Fi وتغييرها والأجهزة القريبة</td><td>تُستخدم في لوحات شريط النظام لعرض Wi-Fi وتشغيله وإيقافه وعرض الشبكات المتاحة. أسماء الشبكات تظهر على الشاشة فقط.</td></tr>
+<tr><td>الموقع (الدقيق)</td><td>يُستخدم لجلب طقس منطقتك، ولأن أندرويد يشترطه لفحص شبكات Wi-Fi. موقعك لا يُخزَّن ولا يُرسل إلينا.</td></tr>
+</table></div>
+<p>تقدر ترفض أو تسحب أي صلاحية من إعدادات أندرويد. الميزات المعتمدة عليها تتوقف، وباقي التطبيق يستمر بالعمل.</p>
+
+<h2>خدمات الأطراف الثالثة</h2>
+<p>بعض الميزات تتصل بخدمات خارجية مباشرة من جهازك. هذه الطلبات تذهب لتلك الخدمات وليس لنا، وتخضع لسياسات خصوصيتها.</p>
+<ul>
+<li><b>الطقس:</b> تُطلب بيانات التوقعات من <a href="https://open-meteo.com/en/terms">Open-Meteo</a> باستخدام الإحداثيات. وإذا ما قدر التطبيق يقرأ موقع الجهاز، قد يقدّر منطقتك التقريبية من عنوان IP عبر <a href="https://ipapi.co/privacy/">ipapi.co</a> أو <a href="https://ipwho.is/">ipwho.is</a>.</li>
+<li><b>نافذة Google:</b> متصفح مدمج (Android WebView) يحمّل صفحات <a href="https://policies.google.com/privacy">Google</a> وأي مواقع تفتحها منه. هذي المواقع قد تستخدم الكوكيز والتخزين المحلي كما في أي متصفح. نحن لا نرى تصفحك ولا نتحكم فيه.</li>
+<li><b>الروابط:</b> فتح روابط المطوّر على GitHub وYouTube والموقع يشغّل متصفحك أو التطبيق المعني.</li>
+</ul>
+
+<h2>المشاركة</h2>
+<p>ما نجمع بياناتك، فما عندنا شيء نبيعه أو نؤجره أو نشاركه مع أي طرف ثالث.</p>
+
+<h2>الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال دون 13 سنة، ولا يجمع معلومات من أي أحد.</p>
+
+<h2>الأمان</h2>
+<p>كل المعالجة تتم محلياً على جهازك. حمّل التطبيق فقط من روابط الإصدارات الرسمية المنشورة من ShueibHub على GitHub.</p>
+
+<h2>التغييرات</h2>
+<p>إذا تغيرت هذه السياسة، تُنشر النسخة المحدثة في هذه الصفحة مع تاريخ جديد.</p>
+
+<h2>التواصل</h2>
+<p>عندك سؤال أو ملاحظة؟ افتح Issue على <a href="https://github.com/ShueibHub/ShueibHub-Forge/issues">github.com/ShueibHub/ShueibHub-Forge</a>.</p>
+</section>
+
+<footer>© 2026 ShueibHub</footer>
+</div>
+</body>
+</html>
